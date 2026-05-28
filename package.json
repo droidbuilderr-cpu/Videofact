@@ -1,0 +1,49 @@
+{
+  "name": "videofact",
+  "version": "0.1.0",
+  "description": "AI YouTube video factory: idea -> ready-to-upload video using Remotion + Claude",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "factory": "tsx src/cli/factory.ts",
+    "ideate": "tsx src/cli/ideate.ts",
+    "script": "tsx src/cli/script.ts",
+    "voiceover": "tsx src/cli/voiceover.ts",
+    "visuals": "tsx src/cli/visuals.ts",
+    "captions": "tsx src/cli/captions.ts",
+    "render": "tsx src/cli/render.ts",
+    "metadata": "tsx src/cli/metadata.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "preview": "remotion preview src/remotion/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@remotion/bundler": "^4.0.240",
+    "@remotion/captions": "^4.0.240",
+    "@remotion/cli": "^4.0.240",
+    "@remotion/install-whisper-cpp": "^4.0.240",
+    "@remotion/media-utils": "^4.0.240",
+    "@remotion/renderer": "^4.0.240",
+    "@remotion/shapes": "^4.0.240",
+    "@remotion/transitions": "^4.0.240",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.1",
+    "node-fetch": "^3.3.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.240",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
